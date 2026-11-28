@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Your Personal Academic & Career Assistant for university study, math tutoring, Python & Data Science learning, career readiness, and personal study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
